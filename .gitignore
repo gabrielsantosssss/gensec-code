@@ -3,3 +3,6 @@ env
 .chromadb
 __pycache__
 *.pyc
+final/.venv/
+final/.env
+__pycache__/
