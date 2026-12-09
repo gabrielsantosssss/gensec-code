@@ -1,0 +1,11 @@
+mcp:
+  servers:
+    logsentinel:
+      command: "python"
+      args: ["logsentinel_server.py"]
+
+google:
+  vertex_ai:
+    enabled: true
+    project_id: "gensec-santos-santosg"
+    location: "global"
